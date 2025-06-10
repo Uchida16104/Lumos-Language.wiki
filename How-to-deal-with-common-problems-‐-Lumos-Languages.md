@@ -1,0 +1,1 @@
+<h1>Here is a summary of how to deal with common problems in the Lumos language.</h1>
