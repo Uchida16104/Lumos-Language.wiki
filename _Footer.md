@@ -1,0 +1,1 @@
+2025 © <a href="https://hirotoshiuchida.glitch.me">Hirotoshi Uchida</a>
